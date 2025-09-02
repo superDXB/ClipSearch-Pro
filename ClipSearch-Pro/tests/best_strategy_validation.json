@@ -1,0 +1,80 @@
+{
+  "T1": {
+    "success": true,
+    "results": [
+      [
+        0.3526858687400818,
+        "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000357.jpg"
+      ],
+      [
+        0.3335106372833252,
+        "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+      ],
+      [
+        0.32376718521118164,
+        "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+      ],
+      [
+        0.30573177337646484,
+        "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000350.jpg"
+      ],
+      [
+        0.2997339963912964,
+        "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+      ]
+    ],
+    "time": 22.081520795822144
+  },
+  "I1": {
+    "success": true,
+    "results": [
+      [
+        0.6561988592147827,
+        "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+      ],
+      [
+        0.48999541997909546,
+        "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+      ],
+      [
+        0.47105661034584045,
+        "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+      ],
+      [
+        0.4396263360977173,
+        "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+      ],
+      [
+        0.43377524614334106,
+        "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+      ]
+    ],
+    "time": 21.239632606506348
+  },
+  "M1": {
+    "success": true,
+    "results": [
+      [
+        0.8158923387527466,
+        "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+      ],
+      [
+        0.696213960647583,
+        "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+      ],
+      [
+        0.6517775654792786,
+        "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+      ],
+      [
+        0.6366659998893738,
+        "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+      ],
+      [
+        0.6250078082084656,
+        "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+      ]
+    ],
+    "time": 21.283251523971558
+  }
+}

@@ -1,0 +1,2306 @@
+{
+  "T1": {
+    "description": "纯文本查询：狗",
+    "query": "狗",
+    "image": null,
+    "results": {
+      "normalized": {
+        "adaptive_weighted": {
+          "success": true,
+          "results": [
+            [
+              0.5038369297981262,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000357.jpg"
+            ],
+            [
+              0.4764437675476074,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.4625246226787567,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.43675971031188965,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000350.jpg"
+            ],
+            [
+              0.4281914234161377,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+            ]
+          ],
+          "time": 19.56032395362854,
+          "error": null
+        },
+        "hierarchical_fusion": {
+          "success": true,
+          "results": [
+            [
+              0.5038369297981262,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000357.jpg"
+            ],
+            [
+              0.4764437675476074,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.4625246226787567,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.43675971031188965,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000350.jpg"
+            ],
+            [
+              0.4281914234161377,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+            ]
+          ],
+          "time": 20.178049087524414,
+          "error": null
+        },
+        "attention_based": {
+          "success": true,
+          "results": [
+            [
+              0.5038369297981262,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000357.jpg"
+            ],
+            [
+              0.4764437675476074,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.4625245928764343,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.43675971031188965,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000350.jpg"
+            ],
+            [
+              0.4281914234161377,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+            ]
+          ],
+          "time": 19.749938011169434,
+          "error": null
+        }
+      },
+      "dynamic": {
+        "adaptive_weighted": {
+          "success": true,
+          "results": [
+            [
+              0.3526858687400818,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000357.jpg"
+            ],
+            [
+              0.3335106372833252,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.32376718521118164,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.30573177337646484,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000350.jpg"
+            ],
+            [
+              0.2997339963912964,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+            ]
+          ],
+          "time": 20.407026052474976,
+          "error": null
+        },
+        "hierarchical_fusion": {
+          "success": true,
+          "results": [
+            [
+              0.3526858687400818,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000357.jpg"
+            ],
+            [
+              0.3335106372833252,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.32376718521118164,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.30573177337646484,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000350.jpg"
+            ],
+            [
+              0.2997339963912964,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+            ]
+          ],
+          "time": 19.948217391967773,
+          "error": null
+        },
+        "attention_based": {
+          "success": true,
+          "results": [
+            [
+              0.3526858687400818,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000357.jpg"
+            ],
+            [
+              0.3335106372833252,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.32376718521118164,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.30573177337646484,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000350.jpg"
+            ],
+            [
+              0.2997339963912964,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+            ]
+          ],
+          "time": 19.466789722442627,
+          "error": null
+        }
+      },
+      "geometric": {
+        "adaptive_weighted": {
+          "success": true,
+          "results": [
+            [
+              0.4913194477558136,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000357.jpg"
+            ],
+            [
+              0.4530450105667114,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.43211832642555237,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.4096921682357788,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000350.jpg"
+            ],
+            [
+              0.40441179275512695,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+            ]
+          ],
+          "time": 20.408151388168335,
+          "error": null
+        },
+        "hierarchical_fusion": {
+          "success": true,
+          "results": [
+            [
+              0.4913194477558136,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000357.jpg"
+            ],
+            [
+              0.4530450105667114,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.43211832642555237,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.4096921682357788,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000350.jpg"
+            ],
+            [
+              0.40441179275512695,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+            ]
+          ],
+          "time": 20.285054445266724,
+          "error": null
+        },
+        "attention_based": {
+          "success": true,
+          "results": [
+            [
+              0.4971427619457245,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000357.jpg"
+            ],
+            [
+              0.46061086654663086,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.4412493407726288,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.4179342985153198,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000350.jpg"
+            ],
+            [
+              0.41193830966949463,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+            ]
+          ],
+          "time": 20.04625368118286,
+          "error": null
+        }
+      }
+    }
+  },
+  "T2": {
+    "description": "纯文本查询：猫",
+    "query": "猫",
+    "image": null,
+    "results": {
+      "normalized": {
+        "adaptive_weighted": {
+          "success": true,
+          "results": [
+            [
+              0.537397563457489,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000008.jpg"
+            ],
+            [
+              0.4968171715736389,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000002.jpg"
+            ],
+            [
+              0.488411545753479,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000012.jpg"
+            ],
+            [
+              0.473577618598938,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000011.jpg"
+            ],
+            [
+              0.4435275197029114,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000286.jpg"
+            ]
+          ],
+          "time": 20.386115074157715,
+          "error": null
+        },
+        "hierarchical_fusion": {
+          "success": true,
+          "results": [
+            [
+              0.537397563457489,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000008.jpg"
+            ],
+            [
+              0.4968171715736389,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000002.jpg"
+            ],
+            [
+              0.488411545753479,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000012.jpg"
+            ],
+            [
+              0.473577618598938,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000011.jpg"
+            ],
+            [
+              0.4435275197029114,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000286.jpg"
+            ]
+          ],
+          "time": 20.230303287506104,
+          "error": null
+        },
+        "attention_based": {
+          "success": true,
+          "results": [
+            [
+              0.5373976230621338,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000008.jpg"
+            ],
+            [
+              0.4968171715736389,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000002.jpg"
+            ],
+            [
+              0.488411545753479,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000012.jpg"
+            ],
+            [
+              0.473577618598938,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000011.jpg"
+            ],
+            [
+              0.4435275197029114,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000286.jpg"
+            ]
+          ],
+          "time": 20.35031223297119,
+          "error": null
+        }
+      },
+      "dynamic": {
+        "adaptive_weighted": {
+          "success": true,
+          "results": [
+            [
+              0.3761783242225647,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000008.jpg"
+            ],
+            [
+              0.3477720022201538,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000002.jpg"
+            ],
+            [
+              0.34188809990882874,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000012.jpg"
+            ],
+            [
+              0.33150434494018555,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000011.jpg"
+            ],
+            [
+              0.31046926975250244,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000286.jpg"
+            ]
+          ],
+          "time": 20.135364532470703,
+          "error": null
+        },
+        "hierarchical_fusion": {
+          "success": true,
+          "results": [
+            [
+              0.3761783242225647,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000008.jpg"
+            ],
+            [
+              0.3477720022201538,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000002.jpg"
+            ],
+            [
+              0.34188809990882874,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000012.jpg"
+            ],
+            [
+              0.33150434494018555,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000011.jpg"
+            ],
+            [
+              0.31046926975250244,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000286.jpg"
+            ]
+          ],
+          "time": 19.90277624130249,
+          "error": null
+        },
+        "attention_based": {
+          "success": true,
+          "results": [
+            [
+              0.3761783242225647,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000008.jpg"
+            ],
+            [
+              0.3477720022201538,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000002.jpg"
+            ],
+            [
+              0.34188809990882874,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000012.jpg"
+            ],
+            [
+              0.33150434494018555,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000011.jpg"
+            ],
+            [
+              0.31046926975250244,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000286.jpg"
+            ]
+          ],
+          "time": 20.165655374526978,
+          "error": null
+        }
+      },
+      "geometric": {
+        "adaptive_weighted": {
+          "success": true,
+          "results": [
+            [
+              0.5181052684783936,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000008.jpg"
+            ],
+            [
+              0.47993290424346924,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000002.jpg"
+            ],
+            [
+              0.4664876461029053,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000012.jpg"
+            ],
+            [
+              0.455267071723938,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000011.jpg"
+            ],
+            [
+              0.4277937412261963,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000286.jpg"
+            ]
+          ],
+          "time": 20.335154056549072,
+          "error": null
+        },
+        "hierarchical_fusion": {
+          "success": true,
+          "results": [
+            [
+              0.5181052684783936,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000008.jpg"
+            ],
+            [
+              0.47993290424346924,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000002.jpg"
+            ],
+            [
+              0.4664876461029053,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000012.jpg"
+            ],
+            [
+              0.455267071723938,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000011.jpg"
+            ],
+            [
+              0.4277937412261963,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000286.jpg"
+            ]
+          ],
+          "time": 20.246867895126343,
+          "error": null
+        },
+        "attention_based": {
+          "success": true,
+          "results": [
+            [
+              0.5258346199989319,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000008.jpg"
+            ],
+            [
+              0.4865735173225403,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000002.jpg"
+            ],
+            [
+              0.4740809500217438,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000012.jpg"
+            ],
+            [
+              0.4625377058982849,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000011.jpg"
+            ],
+            [
+              0.4335411787033081,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000286.jpg"
+            ]
+          ],
+          "time": 20.20649003982544,
+          "error": null
+        }
+      }
+    }
+  },
+  "T3": {
+    "description": "纯文本查询：海边",
+    "query": "海边",
+    "image": null,
+    "results": {
+      "normalized": {
+        "adaptive_weighted": {
+          "success": true,
+          "results": [
+            [
+              0.53703773021698,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000886.jpg"
+            ],
+            [
+              0.5282421708106995,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000547.jpg"
+            ],
+            [
+              0.49831143021583557,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000153.jpg"
+            ],
+            [
+              0.4978846609592438,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000881.jpg"
+            ],
+            [
+              0.49763745069503784,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000577.jpg"
+            ]
+          ],
+          "time": 19.773103952407837,
+          "error": null
+        },
+        "hierarchical_fusion": {
+          "success": true,
+          "results": [
+            [
+              0.53703773021698,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000886.jpg"
+            ],
+            [
+              0.5282421708106995,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000547.jpg"
+            ],
+            [
+              0.49831143021583557,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000153.jpg"
+            ],
+            [
+              0.4978846609592438,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000881.jpg"
+            ],
+            [
+              0.49763745069503784,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000577.jpg"
+            ]
+          ],
+          "time": 19.657865524291992,
+          "error": null
+        },
+        "attention_based": {
+          "success": true,
+          "results": [
+            [
+              0.53703773021698,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000886.jpg"
+            ],
+            [
+              0.5282421708106995,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000547.jpg"
+            ],
+            [
+              0.49831143021583557,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000153.jpg"
+            ],
+            [
+              0.4978846609592438,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000881.jpg"
+            ],
+            [
+              0.49763745069503784,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000577.jpg"
+            ]
+          ],
+          "time": 20.36197066307068,
+          "error": null
+        }
+      },
+      "dynamic": {
+        "adaptive_weighted": {
+          "success": true,
+          "results": [
+            [
+              0.3759263753890991,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000886.jpg"
+            ],
+            [
+              0.36976945400238037,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000547.jpg"
+            ],
+            [
+              0.34881797432899475,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000153.jpg"
+            ],
+            [
+              0.3485192656517029,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000881.jpg"
+            ],
+            [
+              0.34834617376327515,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000577.jpg"
+            ]
+          ],
+          "time": 20.238472938537598,
+          "error": null
+        },
+        "hierarchical_fusion": {
+          "success": true,
+          "results": [
+            [
+              0.3759263753890991,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000886.jpg"
+            ],
+            [
+              0.36976945400238037,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000547.jpg"
+            ],
+            [
+              0.34881797432899475,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000153.jpg"
+            ],
+            [
+              0.3485192656517029,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000881.jpg"
+            ],
+            [
+              0.34834617376327515,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000577.jpg"
+            ]
+          ],
+          "time": 20.25980567932129,
+          "error": null
+        },
+        "attention_based": {
+          "success": true,
+          "results": [
+            [
+              0.3759263753890991,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000886.jpg"
+            ],
+            [
+              0.36976945400238037,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000547.jpg"
+            ],
+            [
+              0.34881797432899475,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000153.jpg"
+            ],
+            [
+              0.3485192656517029,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000881.jpg"
+            ],
+            [
+              0.34834617376327515,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000577.jpg"
+            ]
+          ],
+          "time": 19.999301195144653,
+          "error": null
+        }
+      },
+      "geometric": {
+        "adaptive_weighted": {
+          "success": true,
+          "results": [
+            [
+              0.503787636756897,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000886.jpg"
+            ],
+            [
+              0.4938008785247803,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000547.jpg"
+            ],
+            [
+              0.47235530614852905,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000881.jpg"
+            ],
+            [
+              0.47030067443847656,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000153.jpg"
+            ],
+            [
+              0.4656853973865509,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000798.jpg"
+            ]
+          ],
+          "time": 19.74873638153076,
+          "error": null
+        },
+        "hierarchical_fusion": {
+          "success": true,
+          "results": [
+            [
+              0.503787636756897,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000886.jpg"
+            ],
+            [
+              0.4938008785247803,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000547.jpg"
+            ],
+            [
+              0.47235530614852905,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000881.jpg"
+            ],
+            [
+              0.47030067443847656,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000153.jpg"
+            ],
+            [
+              0.4656853973865509,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000798.jpg"
+            ]
+          ],
+          "time": 20.456918478012085,
+          "error": null
+        },
+        "attention_based": {
+          "success": true,
+          "results": [
+            [
+              0.4921833872795105,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000886.jpg"
+            ],
+            [
+              0.4824998378753662,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000547.jpg"
+            ],
+            [
+              0.46066761016845703,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000881.jpg"
+            ],
+            [
+              0.45913463830947876,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000153.jpg"
+            ],
+            [
+              0.4559195041656494,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000798.jpg"
+            ]
+          ],
+          "time": 19.259148597717285,
+          "error": null
+        }
+      }
+    }
+  },
+  "I1": {
+    "description": "纯图像查询：雪地柯基",
+    "query": null,
+    "image": "data/images/000001.jpg",
+    "results": {
+      "normalized": {
+        "adaptive_weighted": {
+          "success": true,
+          "results": [
+            [
+              0.820248544216156,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+            ],
+            [
+              0.612494170665741,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.5888208150863647,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.5495328307151794,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+            ],
+            [
+              0.5422190427780151,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ]
+          ],
+          "time": 20.23890709877014,
+          "error": null
+        },
+        "hierarchical_fusion": {
+          "success": true,
+          "results": [
+            [
+              0.820248544216156,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+            ],
+            [
+              0.612494170665741,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.5888208150863647,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.5495328307151794,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+            ],
+            [
+              0.5422190427780151,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ]
+          ],
+          "time": 20.354597330093384,
+          "error": null
+        },
+        "attention_based": {
+          "success": true,
+          "results": [
+            [
+              0.820248544216156,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+            ],
+            [
+              0.612494170665741,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.5888208150863647,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.5495328307151794,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+            ],
+            [
+              0.5422190427780151,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ]
+          ],
+          "time": 20.398611068725586,
+          "error": null
+        }
+      },
+      "dynamic": {
+        "adaptive_weighted": {
+          "success": true,
+          "results": [
+            [
+              0.6561988592147827,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+            ],
+            [
+              0.48999541997909546,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.47105661034584045,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.4396263360977173,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+            ],
+            [
+              0.43377524614334106,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ]
+          ],
+          "time": 20.575124263763428,
+          "error": null
+        },
+        "hierarchical_fusion": {
+          "success": true,
+          "results": [
+            [
+              0.6561988592147827,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+            ],
+            [
+              0.48999541997909546,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.47105661034584045,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.4396263360977173,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+            ],
+            [
+              0.43377524614334106,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ]
+          ],
+          "time": 20.498780250549316,
+          "error": null
+        },
+        "attention_based": {
+          "success": true,
+          "results": [
+            [
+              0.6561988592147827,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+            ],
+            [
+              0.48999541997909546,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.47105661034584045,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.4396263360977173,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+            ],
+            [
+              0.43377524614334106,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ]
+          ],
+          "time": 19.993844032287598,
+          "error": null
+        }
+      },
+      "geometric": {
+        "adaptive_weighted": {
+          "success": true,
+          "results": [
+            [
+              0.8244955539703369,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+            ],
+            [
+              0.5949503779411316,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.5649654865264893,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.5251222848892212,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+            ],
+            [
+              0.5124164819717407,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ]
+          ],
+          "time": 20.30521059036255,
+          "error": null
+        },
+        "hierarchical_fusion": {
+          "success": true,
+          "results": [
+            [
+              0.7653853893280029,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+            ],
+            [
+              0.5295380353927612,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.4945613443851471,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.45711398124694824,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+            ],
+            [
+              0.4480862021446228,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000350.jpg"
+            ]
+          ],
+          "time": 19.531174421310425,
+          "error": null
+        },
+        "attention_based": {
+          "success": true,
+          "results": [
+            [
+              0.7653853893280029,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+            ],
+            [
+              0.5295380353927612,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.4945613443851471,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.45711398124694824,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+            ],
+            [
+              0.4480862021446228,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000350.jpg"
+            ]
+          ],
+          "time": 18.496129035949707,
+          "error": null
+        }
+      }
+    }
+  },
+  "I2": {
+    "description": "纯图像查询：边境牧羊犬",
+    "query": null,
+    "image": "data/images/000003.jpg",
+    "results": {
+      "normalized": {
+        "adaptive_weighted": {
+          "success": true,
+          "results": [
+            [
+              0.8135303258895874,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.5799705386161804,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.5694540739059448,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+            ],
+            [
+              0.5330724716186523,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+            ],
+            [
+              0.5297897458076477,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ]
+          ],
+          "time": 18.97813129425049,
+          "error": null
+        },
+        "hierarchical_fusion": {
+          "success": true,
+          "results": [
+            [
+              0.8135303258895874,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.5799704790115356,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.5694540739059448,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+            ],
+            [
+              0.5330724716186523,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+            ],
+            [
+              0.5297897458076477,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ]
+          ],
+          "time": 18.526984930038452,
+          "error": null
+        },
+        "attention_based": {
+          "success": true,
+          "results": [
+            [
+              0.8135303258895874,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.5799704790115356,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.5694540739059448,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+            ],
+            [
+              0.5330724716186523,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+            ],
+            [
+              0.5297897458076477,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ]
+          ],
+          "time": 19.3043532371521,
+          "error": null
+        }
+      },
+      "dynamic": {
+        "adaptive_weighted": {
+          "success": true,
+          "results": [
+            [
+              0.650824248790741,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.46397632360458374,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.45556333661079407,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+            ],
+            [
+              0.4264580011367798,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+            ],
+            [
+              0.4238318204879761,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ]
+          ],
+          "time": 18.860968351364136,
+          "error": null
+        },
+        "hierarchical_fusion": {
+          "success": true,
+          "results": [
+            [
+              0.650824248790741,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.46397632360458374,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.45556333661079407,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+            ],
+            [
+              0.4264580011367798,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+            ],
+            [
+              0.4238318204879761,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ]
+          ],
+          "time": 18.947427988052368,
+          "error": null
+        },
+        "attention_based": {
+          "success": true,
+          "results": [
+            [
+              0.650824248790741,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.46397632360458374,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.45556333661079407,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+            ],
+            [
+              0.4264580011367798,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+            ],
+            [
+              0.4238318204879761,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ]
+          ],
+          "time": 18.774658203125,
+          "error": null
+        }
+      },
+      "geometric": {
+        "adaptive_weighted": {
+          "success": true,
+          "results": [
+            [
+              0.8179256916046143,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.5565322041511536,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.5367992520332336,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+            ],
+            [
+              0.5086621046066284,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+            ],
+            [
+              0.49918824434280396,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ]
+          ],
+          "time": 18.748039484024048,
+          "error": null
+        },
+        "hierarchical_fusion": {
+          "success": true,
+          "results": [
+            [
+              0.7672542333602905,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.4958416521549225,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.464255154132843,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+            ],
+            [
+              0.4490620493888855,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000068.jpg"
+            ],
+            [
+              0.44770872592926025,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+            ]
+          ],
+          "time": 18.56817317008972,
+          "error": null
+        },
+        "attention_based": {
+          "success": true,
+          "results": [
+            [
+              0.7672542333602905,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.4958416521549225,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.464255154132843,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+            ],
+            [
+              0.4490620493888855,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000068.jpg"
+            ],
+            [
+              0.44770872592926025,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+            ]
+          ],
+          "time": 19.318556547164917,
+          "error": null
+        }
+      }
+    }
+  },
+  "I3": {
+    "description": "纯图像查询：海边小狗",
+    "query": null,
+    "image": "data/images/000005.jpg",
+    "results": {
+      "normalized": {
+        "adaptive_weighted": {
+          "success": true,
+          "results": [
+            [
+              0.8107556104660034,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.6699616312980652,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.5883548259735107,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.5769084095954895,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+            ],
+            [
+              0.5556219816207886,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000225.jpg"
+            ]
+          ],
+          "time": 18.723063945770264,
+          "error": null
+        },
+        "hierarchical_fusion": {
+          "success": true,
+          "results": [
+            [
+              0.8107556104660034,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.6699616312980652,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.5883548259735107,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.5769083499908447,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+            ],
+            [
+              0.5556219816207886,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000225.jpg"
+            ]
+          ],
+          "time": 18.660449028015137,
+          "error": null
+        },
+        "attention_based": {
+          "success": true,
+          "results": [
+            [
+              0.8107556104660034,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.6699616312980652,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.5883548259735107,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.5769083499908447,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+            ],
+            [
+              0.5556219816207886,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000225.jpg"
+            ]
+          ],
+          "time": 18.56247901916504,
+          "error": null
+        }
+      },
+      "dynamic": {
+        "adaptive_weighted": {
+          "success": true,
+          "results": [
+            [
+              0.6486045122146606,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.5359693169593811,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.47068387269973755,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.4615267515182495,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+            ],
+            [
+              0.44449758529663086,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000225.jpg"
+            ]
+          ],
+          "time": 18.36596417427063,
+          "error": null
+        },
+        "hierarchical_fusion": {
+          "success": true,
+          "results": [
+            [
+              0.6486045122146606,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.5359693169593811,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.47068387269973755,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.4615267515182495,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+            ],
+            [
+              0.44449758529663086,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000225.jpg"
+            ]
+          ],
+          "time": 19.14736843109131,
+          "error": null
+        },
+        "attention_based": {
+          "success": true,
+          "results": [
+            [
+              0.6486045122146606,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.5359693169593811,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.47068387269973755,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.4615267515182495,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+            ],
+            [
+              0.44449758529663086,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000225.jpg"
+            ]
+          ],
+          "time": 18.195555210113525,
+          "error": null
+        }
+      },
+      "geometric": {
+        "adaptive_weighted": {
+          "success": true,
+          "results": [
+            [
+              0.8123746514320374,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.6533610224723816,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.570950448513031,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.5461636781692505,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000225.jpg"
+            ],
+            [
+              0.5451740026473999,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+            ]
+          ],
+          "time": 18.35506319999695,
+          "error": null
+        },
+        "hierarchical_fusion": {
+          "success": true,
+          "results": [
+            [
+              0.7545675039291382,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.585787296295166,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.51856529712677,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.49822932481765747,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000225.jpg"
+            ],
+            [
+              0.4713791310787201,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+            ]
+          ],
+          "time": 19.142487287521362,
+          "error": null
+        },
+        "attention_based": {
+          "success": true,
+          "results": [
+            [
+              0.7545675039291382,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.585787296295166,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.51856529712677,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.49822932481765747,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000225.jpg"
+            ],
+            [
+              0.4713791310787201,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+            ]
+          ],
+          "time": 18.236109733581543,
+          "error": null
+        }
+      }
+    }
+  },
+  "M1": {
+    "description": "混合查询：狗 + 雪地柯基",
+    "query": "狗",
+    "image": "data/images/000001.jpg",
+    "results": {
+      "normalized": {
+        "adaptive_weighted": {
+          "success": true,
+          "results": [
+            [
+              0.7730567455291748,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+            ],
+            [
+              0.687253475189209,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.6385231018066406,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.6341164708137512,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.6170639991760254,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+            ]
+          ],
+          "time": 18.239831686019897,
+          "error": null
+        },
+        "hierarchical_fusion": {
+          "success": true,
+          "results": [
+            [
+              0.7730567455291748,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+            ],
+            [
+              0.687253475189209,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.6385231018066406,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.6341164708137512,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.6170639991760254,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+            ]
+          ],
+          "time": 18.238783359527588,
+          "error": null
+        },
+        "attention_based": {
+          "success": true,
+          "results": [
+            [
+              0.7121962308883667,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+            ],
+            [
+              0.6622686386108398,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.6167817115783691,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.6103805303573608,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.6028884649276733,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000357.jpg"
+            ]
+          ],
+          "time": 18.130808115005493,
+          "error": null
+        }
+      },
+      "dynamic": {
+        "adaptive_weighted": {
+          "success": true,
+          "results": [
+            [
+              0.8158923387527466,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+            ],
+            [
+              0.696213960647583,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.6517775654792786,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.6366659998893738,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.6250078082084656,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+            ]
+          ],
+          "time": 18.11116600036621,
+          "error": null
+        },
+        "hierarchical_fusion": {
+          "success": true,
+          "results": [
+            [
+              0.8158923387527466,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+            ],
+            [
+              0.696213960647583,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.6517775654792786,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.6366659998893738,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.6250078082084656,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+            ]
+          ],
+          "time": 18.264580726623535,
+          "error": null
+        },
+        "attention_based": {
+          "success": true,
+          "results": [
+            [
+              0.8158923387527466,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+            ],
+            [
+              0.696213960647583,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.6517775654792786,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.6366659998893738,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.6250078082084656,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+            ]
+          ],
+          "time": 18.193186283111572,
+          "error": null
+        }
+      },
+      "geometric": {
+        "adaptive_weighted": {
+          "success": true,
+          "results": [
+            [
+              0.7416351437568665,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+            ],
+            [
+              0.6369870901107788,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.5966895818710327,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.586787223815918,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.5713047981262207,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+            ]
+          ],
+          "time": 18.60665988922119,
+          "error": null
+        },
+        "hierarchical_fusion": {
+          "success": true,
+          "results": [
+            [
+              0.7416351437568665,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+            ],
+            [
+              0.6369870901107788,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.5966895818710327,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.586787223815918,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.5713047981262207,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000010.jpg"
+            ]
+          ],
+          "time": 19.511995792388916,
+          "error": null
+        },
+        "attention_based": {
+          "success": true,
+          "results": [
+            [
+              0.7137654423713684,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000001.jpg"
+            ],
+            [
+              0.6207742691040039,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.5783311128616333,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.5756213665008545,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.5595641136169434,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000357.jpg"
+            ]
+          ],
+          "time": 18.847434759140015,
+          "error": null
+        }
+      }
+    }
+  },
+  "M2": {
+    "description": "混合查询：海边 + 海边小狗",
+    "query": "海边",
+    "image": "data/images/000005.jpg",
+    "results": {
+      "normalized": {
+        "adaptive_weighted": {
+          "success": true,
+          "results": [
+            [
+              0.7620401382446289,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.6521514654159546,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.6394057869911194,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000886.jpg"
+            ],
+            [
+              0.6280785202980042,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000547.jpg"
+            ],
+            [
+              0.6065253615379333,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ]
+          ],
+          "time": 19.418642044067383,
+          "error": null
+        },
+        "hierarchical_fusion": {
+          "success": true,
+          "results": [
+            [
+              0.7620401382446289,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.6521514654159546,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.6394057869911194,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000886.jpg"
+            ],
+            [
+              0.6280785202980042,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000547.jpg"
+            ],
+            [
+              0.6065253615379333,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ]
+          ],
+          "time": 18.3292076587677,
+          "error": null
+        },
+        "attention_based": {
+          "success": true,
+          "results": [
+            [
+              0.8066056966781616,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.6842663884162903,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.6276310086250305,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.6223054528236389,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000886.jpg"
+            ],
+            [
+              0.6111000180244446,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000547.jpg"
+            ]
+          ],
+          "time": 18.347881317138672,
+          "error": null
+        }
+      },
+      "dynamic": {
+        "adaptive_weighted": {
+          "success": true,
+          "results": [
+            [
+              0.8066056966781616,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.6842663884162903,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.6276310086250305,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.6223054528236389,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000886.jpg"
+            ],
+            [
+              0.6111000180244446,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000547.jpg"
+            ]
+          ],
+          "time": 19.851988792419434,
+          "error": null
+        },
+        "hierarchical_fusion": {
+          "success": true,
+          "results": [
+            [
+              0.8066056966781616,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.6842663884162903,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.6276310086250305,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.6223054528236389,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000886.jpg"
+            ],
+            [
+              0.6111000180244446,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000547.jpg"
+            ]
+          ],
+          "time": 19.06672692298889,
+          "error": null
+        },
+        "attention_based": {
+          "success": true,
+          "results": [
+            [
+              0.8066056966781616,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.6842663884162903,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.6276310086250305,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ],
+            [
+              0.6223054528236389,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000886.jpg"
+            ],
+            [
+              0.6111000180244446,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000547.jpg"
+            ]
+          ],
+          "time": 19.515172481536865,
+          "error": null
+        }
+      },
+      "geometric": {
+        "adaptive_weighted": {
+          "success": true,
+          "results": [
+            [
+              0.7282297611236572,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.6220474243164062,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.588857114315033,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000886.jpg"
+            ],
+            [
+              0.5802345871925354,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000547.jpg"
+            ],
+            [
+              0.5657652616500854,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ]
+          ],
+          "time": 19.213072538375854,
+          "error": null
+        },
+        "hierarchical_fusion": {
+          "success": true,
+          "results": [
+            [
+              0.7282297611236572,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.6220474243164062,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.588857114315033,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000886.jpg"
+            ],
+            [
+              0.5802345871925354,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000547.jpg"
+            ],
+            [
+              0.5657652616500854,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ]
+          ],
+          "time": 18.87907862663269,
+          "error": null
+        },
+        "attention_based": {
+          "success": true,
+          "results": [
+            [
+              0.7453665137290955,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000005.jpg"
+            ],
+            [
+              0.6389991044998169,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000004.jpg"
+            ],
+            [
+              0.5915804505348206,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000886.jpg"
+            ],
+            [
+              0.5861935615539551,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000547.jpg"
+            ],
+            [
+              0.5789328813552856,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000003.jpg"
+            ]
+          ],
+          "time": 18.325911045074463,
+          "error": null
+        }
+      }
+    }
+  },
+  "M3": {
+    "description": "混合查询：猫 + 猫咪图片",
+    "query": "猫",
+    "image": "data/images/000002.jpg",
+    "results": {
+      "normalized": {
+        "adaptive_weighted": {
+          "success": true,
+          "results": [
+            [
+              0.8157040476799011,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000002.jpg"
+            ],
+            [
+              0.727790117263794,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000012.jpg"
+            ],
+            [
+              0.7257460355758667,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000008.jpg"
+            ],
+            [
+              0.6487950682640076,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000011.jpg"
+            ],
+            [
+              0.6446069478988647,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000006.jpg"
+            ]
+          ],
+          "time": 19.449729919433594,
+          "error": null
+        },
+        "hierarchical_fusion": {
+          "success": true,
+          "results": [
+            [
+              0.8157040476799011,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000002.jpg"
+            ],
+            [
+              0.727790117263794,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000012.jpg"
+            ],
+            [
+              0.7257460355758667,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000008.jpg"
+            ],
+            [
+              0.6487950682640076,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000011.jpg"
+            ],
+            [
+              0.6446069478988647,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000006.jpg"
+            ]
+          ],
+          "time": 19.068044662475586,
+          "error": null
+        },
+        "attention_based": {
+          "success": true,
+          "results": [
+            [
+              0.7684537768363953,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000002.jpg"
+            ],
+            [
+              0.7073674201965332,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000008.jpg"
+            ],
+            [
+              0.6968311071395874,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000012.jpg"
+            ],
+            [
+              0.6306682825088501,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000011.jpg"
+            ],
+            [
+              0.617983877658844,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000006.jpg"
+            ]
+          ],
+          "time": 18.975378274917603,
+          "error": null
+        }
+      },
+      "dynamic": {
+        "adaptive_weighted": {
+          "success": true,
+          "results": [
+            [
+              0.8445397615432739,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000002.jpg"
+            ],
+            [
+              0.7423192262649536,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000012.jpg"
+            ],
+            [
+              0.727741003036499,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000008.jpg"
+            ],
+            [
+              0.6566780805587769,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000006.jpg"
+            ],
+            [
+              0.6522753238677979,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000011.jpg"
+            ]
+          ],
+          "time": 19.819303274154663,
+          "error": null
+        },
+        "hierarchical_fusion": {
+          "success": true,
+          "results": [
+            [
+              0.8445397615432739,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000002.jpg"
+            ],
+            [
+              0.7423192262649536,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000012.jpg"
+            ],
+            [
+              0.727741003036499,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000008.jpg"
+            ],
+            [
+              0.6566780805587769,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000006.jpg"
+            ],
+            [
+              0.6522753238677979,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000011.jpg"
+            ]
+          ],
+          "time": 20.229516983032227,
+          "error": null
+        },
+        "attention_based": {
+          "success": true,
+          "results": [
+            [
+              0.8445397615432739,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000002.jpg"
+            ],
+            [
+              0.7423192262649536,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000012.jpg"
+            ],
+            [
+              0.727741003036499,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000008.jpg"
+            ],
+            [
+              0.6566780805587769,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000006.jpg"
+            ],
+            [
+              0.6522753238677979,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000011.jpg"
+            ]
+          ],
+          "time": 18.99986982345581,
+          "error": null
+        }
+      },
+      "geometric": {
+        "adaptive_weighted": {
+          "success": true,
+          "results": [
+            [
+              0.7751743793487549,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000002.jpg"
+            ],
+            [
+              0.6777400374412537,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000012.jpg"
+            ],
+            [
+              0.6625792384147644,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000008.jpg"
+            ],
+            [
+              0.5932804942131042,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000006.jpg"
+            ],
+            [
+              0.5774188041687012,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000011.jpg"
+            ]
+          ],
+          "time": 18.928444862365723,
+          "error": null
+        },
+        "hierarchical_fusion": {
+          "success": true,
+          "results": [
+            [
+              0.7751743793487549,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000002.jpg"
+            ],
+            [
+              0.6777400374412537,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000012.jpg"
+            ],
+            [
+              0.6625792384147644,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000008.jpg"
+            ],
+            [
+              0.5932804942131042,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000006.jpg"
+            ],
+            [
+              0.5774188041687012,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000011.jpg"
+            ]
+          ],
+          "time": 19.19769287109375,
+          "error": null
+        },
+        "attention_based": {
+          "success": true,
+          "results": [
+            [
+              0.751589298248291,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000002.jpg"
+            ],
+            [
+              0.6588541269302368,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000012.jpg"
+            ],
+            [
+              0.6477012634277344,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000008.jpg"
+            ],
+            [
+              0.5748716592788696,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000006.jpg"
+            ],
+            [
+              0.5621222853660583,
+              "C:\\Users\\dxb\\Desktop\\CLIP7\\ClipSearch-Pro\\data\\images\\000011.jpg"
+            ]
+          ],
+          "time": 19.36414098739624,
+          "error": null
+        }
+      }
+    }
+  }
+}
